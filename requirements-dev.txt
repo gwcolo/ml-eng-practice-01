@@ -1,0 +1,10 @@
+# requirements-dev.txt — optional dev/teaching tools
+# Use with: pip install -r requirements-dev.txt
+jupyterlab>=4,<5
+ipykernel>=6,<7
+black>=24.3
+ruff>=0.5
+mypy>=1.10
+pytest>=8
+pre-commit>=3.7
+types-PyYAML>=6.0.12
