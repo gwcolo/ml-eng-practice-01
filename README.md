@@ -8,7 +8,7 @@ This repo is a teaching-by-doing example for researchers who want to move from *
 
 ## Who this is for (and why it might help)
 
-- **Academic ML researchers.** You may not need full “productionization,” but you might want to turn a research notebook into a small, reusable script or CLI. This repo shows a gentle path and the patterns to copy.
+- **Academic ML researchers.** You may not need full “productionization,” but you might want to turn a research notebook into a small, reusable script or CLI. This repo shows the next step forward and the patterns to copy.
 - **Industry data scientists.** If you’ve been deep in a long EDA/data‑prep phase, some engineering muscles (packaging, CLIs, tests) can get rusty. Think of this as a friendly refresher with small, focused steps.
 - **Myself (in a way).** It's always good to review the basics & build better habits. There are also some more complex data examples (stay tuned) that I'd like to figure out, and this is the baseline.
 
